@@ -6,7 +6,7 @@ Windows v1.0 release and supporting materials for the psychological horror game.
 - [Trailer](./Trailer.mp4)
 - [Game design document](Game%20Design%20Document%20Gold.pdf)
 - [Technical design document](TDD-Gold.pdf)
-- [Unity source](https://github.com/Yassir-Essabbahy/Recording0217Porject)
+- [Unity source](https://github.com/Yassir-Essabbahy/recording-0217-game-prototype)
 
 ## Screenshots
 
