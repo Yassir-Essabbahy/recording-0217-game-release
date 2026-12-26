@@ -1,22 +1,16 @@
-## 🎮 Game Release
+# Recording 02:17 | Game Release
 
-🔹 Version: v1.0 
-🔹 Platform: Windows (PC)
+Windows v1.0 release and supporting materials for the psychological horror game.
 
-👉 Download the Final build:
-https://drive.google.com/drive/folders/1ioY5DbmUV4OU8YAFv4EmaM4mRlcSMHyH?usp=sharing
+- [Game on itch.io](https://yassir001.itch.io/recording-0217)
+- [Trailer](./Trailer.mp4)
+- [Game design document](Game%20Design%20Document%20Gold.pdf)
+- [Technical design document](TDD-Gold.pdf)
+- [Unity source](https://github.com/Yassir-Essabbahy/Recording0217Porject)
 
+## Screenshots
 
-## 🎥 Trailer
-
-[Watch the trailer](./Trailer.mp4)
-
-## 📸 Screenshot
-
-![MainMenu PC Desktop](s1.png)
-
-![First Room](s3.png)
-
+![Main menu](s1.png)
+![First room](s3.png)
 ![Hallway](s4.png)
-
-![PC Desktop](s5.png)"# Recording-02-17-Game" 
+![PC desktop](s5.png)
